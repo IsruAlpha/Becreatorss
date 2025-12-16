@@ -16,6 +16,10 @@ export const metadata: Metadata = {
   title: "beInspired – Creator-style Telegram posts",
   description:
     "Paste a Telegram username and topic, then generate on-brand posts powered by Groq and Llama 3.1.",
+  icons: {
+    icon: "/logo.svg",
+    apple: "/logo.svg",
+  },
 };
 
 export default function RootLayout({

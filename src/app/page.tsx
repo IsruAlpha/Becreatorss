@@ -118,7 +118,7 @@ export default function Home() {
         <div className="mb-10 flex w-full items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <img
-              src="/logo.png"
+              src="/logo.svg"
               alt="beCreator"
               className="h-9 w-9 rounded-2xl shadow-lg shadow-sky-500/40"
             />
@@ -140,7 +140,7 @@ export default function Home() {
             </span>
           </h1>
           <p className="max-w-xl text-pretty text-sm text-zinc-400 sm:text-base">
-            Paste a Telegram handle and topic. Get 3 AI-crafted posts that
+            Paste a Telegram handle and topic. Get 3 crafted posts that
             capture their voice, style, and perspective.
           </p>
         </section>
