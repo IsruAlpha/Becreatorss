@@ -100,11 +100,8 @@ export async function POST(request: Request) {
     fetch('http://127.0.0.1:7242/ingest/c4520584-08d9-41d9-ba7e-e63dd30c220b',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(logData2)}).catch(()=>{});
     // #endregion
 
-    // Prefer environment variable, but fall back to a local development key
-    // so the app can function even if Next.js env loading is misconfigured.
-    const apiKey =
-      process.env.GROQ_API_KEY ??
-      "REDACTED";
+    // Prefer environment variable
+    const apiKey = process.env.GROQ_API_KEY ?? "";
     
     // #region agent log
     const logPath3 = 'c:\\Users\\Family\\beCreator\\.cursor\\debug.log';
